@@ -36,7 +36,7 @@ const ITEMS = [
     description: 'High-energy participation moment during a spoken English interaction task.',
   },
   {
-    image: 'Assets/blog/activity 3.jpeg',
+    image: 'Assets/blog/activity3.jpeg',
     name: 'Creative',
     description: 'Creative communication session using roleplay and conversation activities.',
   },
